@@ -1,0 +1,1346 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TRẮC NGHIỆM DƯỢC LÝ THUỐC HƯỚNG THẦN - TEAMDRCAT</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<script src="https://unpkg.com/react@18/umd/react.production.min.js" crossorigin></script>
+<script src="https://unpkg.com/react-dom@18/umd/react-dom.production.min.js" crossorigin></script>
+<script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+<script>
+  tailwind.config = {
+    darkMode: 'class',
+  }
+</script>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+body { font-family: 'Inter', sans-serif; }
+.custom-scrollbar::-webkit-scrollbar { width: 6px; }
+.custom-scrollbar::-webkit-scrollbar-track { background: transparent; }
+.custom-scrollbar::-webkit-scrollbar-thumb { background: #8b5cf6; border-radius: 10px; } /* violet-500 */
+.custom-scrollbar::-webkit-scrollbar-thumb:hover { background: #7c3aed; } /* violet-600 */
+.option-transition { transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1); }
+html { scroll-behavior: smooth; }
+
+/* --- Hiệu ứng Nền Animated Gradient Sáng Tạo (Chủ đề Cosmic Nebula) --- */
+.bg-animated {
+    background: linear-gradient(-45deg, #dbeafe, #f3e8ff, #fae8ff, #e0e7ff);
+    background-size: 400% 400%;
+    animation: cosmicBG 15s ease infinite;
+}
+.dark .bg-animated {
+    background: linear-gradient(-45deg, #020617, #1e1b4b, #0f172a, #2e1065);
+    background-size: 400% 400%;
+    animation: cosmicBG 15s ease infinite;
+}
+@keyframes cosmicBG {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+.btn-gradient {
+    background: linear-gradient(to right, #3b82f6, #8b5cf6); /* blue to violet */
+    background-size: 200% auto;
+    transition: 0.5s;
+}
+.btn-gradient:hover {
+    background-position: right center;
+}
+.glass-panel {
+    background: rgba(255, 255, 255, 0.65);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    border: 1px solid rgba(255, 255, 255, 0.5);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+}
+.dark .glass-panel {
+    background: rgba(30, 41, 59, 0.75);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+}
+</style>
+</head>
+<body class="bg-animated text-slate-900 dark:text-slate-100 transition-colors duration-500 min-h-screen">
+<div id="root"></div>
+
+<script type="text/template" id="quizData">
+DƯỢC LÝ CƠ BẢN THUỐC HƯỚNG THẦN
+Tài liệu được biên soạn bởi TEAMDRCAT dựa trên kiến thức chuẩn Y Hà Nội
+Nghiêm cấm sao chép dưới mọi hình thức!!
+
+Câu 1: Một bệnh nhân nam 25 tuổi được chẩn đoán mắc bệnh tâm thần phân liệt. Theo cơ chế bệnh sinh, triệu chứng dương tính (hưng cảm, hoang tưởng) chủ yếu do sự tăng hoạt động của hệ nào?
+A. Hệ Dopaminergic tại hệ viền
+B. Hệ Serotoninergic tại vùng trán trước
+C. Hệ Noradrenergic
+D. Hệ Cholinergic
+Đáp án: A
+
+Câu 2: Triệu chứng âm tính (trầm cảm, thờ ơ, lãnh đạm) trong bệnh tâm thần phân liệt chủ yếu liên quan đến thụ thể nào?
+A. Thụ thể D2 ở hệ viền
+B. Thụ thể 5HT2A ở vùng trán trước
+C. Thụ thể H1 trung ương
+D. Thụ thể Muscarinic
+Đáp án: B
+
+Câu 3: Thuốc an thần kinh cổ điển như Haloperidol tác động chủ yếu lên thụ thể nào để điều trị triệu chứng dương tính?
+A. Ức chế mạnh thụ thể D2
+B. Ức chế mạnh thụ thể 5HT2A
+C. Ức chế thụ thể H1
+D. Ức chế thụ thể Alpha-adrenergic
+Đáp án: A
+
+Câu 4: Case lâm sàng: Một bệnh nhân nam 30 tuổi, đang được điều trị tâm thần phân liệt bằng một thuốc an thần kinh cổ điển. Bệnh nhân xuất hiện các triệu chứng: run tay, đi lại chậm chạp, cứng cơ. Tác dụng phụ này xảy ra do thuốc ức chế thụ thể D2 ở vùng nào của não?
+A. Nhân xám trung ương
+B. Hệ viền (limbic)
+C. Vùng trán trước
+D. Tuyến yên
+Đáp án: A
+
+Câu 5: Thuốc an thần kinh không điển hình (thế hệ mới) như Olanzapine có ưu điểm gì hơn so với nhóm cổ điển? 
+A. Tác động tốt hơn trên cả triệu chứng âm tính và dương tính 
+B. Chỉ có tác dụng trên triệu chứng dương tính
+C. Gây ra nhiều hội chứng Parkinson hơn
+D. Không có tác dụng an thần
+Đáp án: A
+
+Câu 6: Một bệnh nhân nữ đang dùng thuốc an thần kinh và có triệu chứng tiết sữa bất thường (không liên quan đến thai kỳ) và rối loạn kinh nguyệt. Tác dụng phụ này là do cơ chế nào?
+A. Ức chế D2 ở tuyến yên làm tăng Prolactin
+B. Kích thích thụ thể 5HT2A
+C. Ức chế thụ thể Muscarinic
+D. Ức chế tái thu hồi Serotonin
+Đáp án: A
+
+Câu 7: Thuốc Sulpirid khi dùng ở liều thấp (≤200mg) có tác dụng chủ yếu trên thụ thể nào và được chỉ định cho bệnh gì ngoài tâm thần?
+A. Tác dụng trên 5HT2A, chỉ định trị loét dạ dày
+B. Tác dụng trên D2, chỉ định trị nấc
+C. Tác dụng trên H1, chỉ định chống nôn
+D. Tác dụng trên D2, chỉ định gây mê
+Đáp án: A
+
+Câu 8: Theo cơ chế bệnh sinh của trầm cảm, sự thiếu hụt các monoamin nào được cho là nguyên nhân chính?
+A. Serotonin (5-HT) và Norepinephrin (NE)
+B. Dopamine và Acetylcholine
+C. GABA và Glutamate
+D. Histamine và Prolactin
+Đáp án: A
+
+Câu 9: Nhóm thuốc nào được coi là lựa chọn đầu tay (first-line) trong điều trị trầm cảm do có độ an toàn cao và ít tác dụng phụ?
+A. Ức chế tái thu hồi chọn lọc Serotonin (SSRI)
+B. Thuốc chống trầm cảm ba vòng (TCA)
+C. Ức chế men Monoamine Oxidase (MAOI)
+D. Thuốc an thần kinh không điển hình
+Đáp án: A
+
+Câu 10: Case lâm sàng: Một bệnh nhân 45 tuổi được chẩn đoán trầm cảm. Bệnh nhân có tiền sử bệnh tim mạch và đang dùng nhiều loại thuốc. Bác sĩ muốn kê một loại thuốc chống trầm cảm ít ảnh hưởng đến hệ tim mạch và ít tương tác thuốc nhất. Lựa chọn nào sau đây là phù hợp nhất?
+A. Sertraline (một SSRI)
+B. Amitriptyline (một TCA)
+C. Phenelzine (một MAOI)
+D. Olanzapine (một thuốc an thần kinh)
+Đáp án: A
+
+Câu 11: Tác dụng phụ phổ biến nhất trên đường tiêu hóa của nhóm thuốc SSRI khi mới bắt đầu điều trị là gì?
+A. Buồn nôn, rối loạn tiêu hóa, tiêu chảy
+B. Táo bón, khô miệng 
+C. Tăng cân nhanh
+D. Loét dạ dày
+Đáp án: A
+
+Câu 12: Thuốc chống trầm cảm ba vòng (TCA) gây ra tác dụng phụ hạ huyết áp tư thế đứng do ức chế thụ thể nào?
+A. Thụ thể α-adrenergic
+B. Thụ thể β-adrenergic
+C. Thụ thể Muscarinic
+D. Thụ thể Histamine H1
+Đáp án: A
+
+Câu 13: Một tương tác cực kỳ nguy hiểm của nhóm thuốc MAOI là "hội chứng phô mai", gây ra cơn tăng huyết áp kịch phát khi bệnh nhân ăn thực phẩm chứa nhiều chất gì?
+A. Tyramin
+B. Tryptophan
+C. Glutamate
+D. Histamine
+Đáp án: A
+
+Câu 14: Hội chứng Serotonin là một tình trạng cấp cứu y khoa có thể xảy ra khi phối hợp MAOI với nhóm thuốc nào sau đây?
+A. SSRI (ví dụ: Fluoxetine)
+B. Benzodiazepine (ví dụ: Diazepam)
+C. Thuốc chẹn beta (ví dụ: Propranolol)
+D. Thuốc lợi tiểu (ví dụ: Furosemide)
+Đáp án: A
+
+Câu 15: Nhóm thuốc SNRI (Ức chế tái thu hồi Serotonin và Norepinephrin) như Duloxetine được chỉ định cho trường hợp nào ngoài trầm cảm?
+A. Điều trị đau do thần kinh, đau xơ cơ hóa
+B. Điều trị tâm thần phân liệt
+C. Chống nôn sau hóa trị
+D. Điều trị động kinh
+Đáp án: A
+
+Câu 16: Clopromazin và Haloperidol thuộc nhóm thuốc an thần kinh nào?
+A. Nhóm cổ điển (thế hệ thứ nhất)
+B. Nhóm mới (không điển hình/thế hệ thứ hai)
+C. Nhóm thuốc ổn định khí sắc
+D. Nhóm thuốc giải lo âu
+Đáp án: A
+
+Câu 17: Ngoài chỉ định chính là điều trị loạn thần, Haloperidol còn được sử dụng hiệu quả trong trường hợp nào?
+A. Chống nôn (đặc biệt là nôn nghiêm trọng không đáp ứng)
+B. Trị loét dạ dày
+C. Trị đau nửa đầu
+D. Trị đái dầm
+Đáp án: A
+
+Câu 18: Case lâm sàng: Một bệnh nhân nam 22 tuổi, có các triệu chứng thờ ơ, lãnh đạm, giảm tập trung, mất ngủ và ngại giao tiếp xã hội kéo dài. Bác sĩ chẩn đoán tâm thần phân liệt với triệu chứng âm tính nổi trội. Thuốc nào sau đây là lựa chọn phù hợp hơn?
+A. Risperidon
+B. Haloperidol
+C. Clopromazin
+D. Diazepam
+Đáp án: A
+
+Câu 19: Tác dụng phụ gây an thần, buồn ngủ của nhiều thuốc hướng thần (cả an thần kinh và chống trầm cảm) là do ức chế thụ thể nào?
+A. Thụ thể H1 trung ương
+B. Thụ thể D2
+C. Thụ thể 5HT2A
+D. Thụ thể β-adrenergic
+Đáp án: A
+
+Câu 20: Tại sao thuốc chống trầm cảm ba vòng (TCA) được chỉ định trong điều trị đái dầm và đau sau zona?
+A. Do tác dụng kháng cholinergic (gây bí tiểu) và tác dụng giảm đau thần kinh
+B. Do tác dụng an thần mạnh
+C. Do tác dụng ức chế tái thu hồi Dopamine
+D. Do tác dụng chẹn kênh canxi
+Đáp án: A
+
+Câu 21: Theo ICD-10, để chẩn đoán một giai đoạn trầm cảm, các triệu chứng phải kéo dài ít nhất bao lâu?
+A. 2 tuần
+B. 1 tháng
+C. 6 tháng
+D. 1 tuần
+Đáp án: A
+
+Câu 22: Fluoxetine (Prozac) thuộc nhóm thuốc chống trầm cảm nào?
+A. Ức chế tái thu hồi chọn lọc Serotonin (SSRI)
+B. Ức chế tái thu hồi Serotonin và Norepinephrin (SNRI)
+C. Thuốc chống trầm cảm ba vòng (TCA)
+D. Ức chế men Monoamine Oxidase (MAOI)
+Đáp án: A
+
+Câu 23: Tác dụng phụ nào sau đây là đặc trưng của nhóm SSRI và thường ảnh hưởng đến sự tuân thủ điều trị của bệnh nhân?
+A. Giảm chức năng và hứng thú tình dục
+B. Hội chứng Parkinson
+C. Tăng huyết áp kịch phát
+D. Khô miệng, táo bón
+Đáp án: A
+
+Câu 24: So với nhóm TCA, nhóm SNRI có ưu điểm gì?
+A. Tác dụng tương đương nhưng ít tác dụng phụ không mong muốn hơn
+B. Hiệu quả điều trị cao hơn nhiều
+C. Chỉ cần dùng một liều duy nhất
+D. Không gây ra bất kỳ tác dụng phụ nào trên đường tiêu hóa
+Đáp án: A
+
+Câu 25: MAO-A và MAO-B là hai loại enzyme Monoamine Oxidase. Loại nào là mục tiêu chính của thuốc chống trầm cảm?
+A. MAO-A
+B. MAO-B
+C. Cả hai đều quan trọng như nhau
+D. Không loại nào cả
+Đáp án: A
+
+Câu 26: Bệnh tâm thần phân liệt được đặc trưng bởi sự hiện diện của cả triệu chứng dương tính và âm tính trong thời gian bao lâu?
+A. Kéo dài ≥6 tháng
+B. Kéo dài ≥2 tuần
+C. Kéo dài ≥1 năm
+D. Xuất hiện đột ngột và biến mất
+Đáp án: A
+
+Câu 27: Việc ức chế thụ thể Muscarinic (tác dụng kháng cholinergic) bởi các thuốc hướng thần có thể gây ra tác dụng phụ nào sau đây?
+A. Khô miệng, giảm trí nhớ, táo bón
+B. Chậm nhịp tim, co thắt phế quản
+C. Hạ huyết áp tư thế
+D. Tăng tiết prolactin
+Đáp án: A
+
+Câu 28: Case lâm sàng: Một bệnh nhân nữ 50 tuổi bị trầm cảm nặng, không đáp ứng với SSRI. Bác sĩ quyết định chuyển sang dùng Amitriptyline (một TCA). Bác sĩ cần cảnh báo bệnh nhân về những tác dụng phụ nào có khả năng xảy ra cao nhất trong thời gian đầu?
+A. Buồn ngủ, khô miệng và chóng mặt khi đứng dậy
+B. Bồn chồn, mất ngủ và tiêu chảy
+C. Run, cứng cơ và đi lại chậm chạp
+D. Tăng cân và tăng tiết sữa
+Đáp án: A
+
+Câu 29: Trong bảng so sánh các thuốc an thần kinh, thuốc nào có tác dụng kháng Histamin (H1) và Muscarinic (M1) mạnh nhất, dẫn đến tác dụng an thần và kháng cholinergic rõ rệt?
+A. Olanzapin
+B. Haloperidol
+C. Risperidon
+D. Sulpirid
+Đáp án: A
+
+Câu 30: Tại sao việc điều trị triệu chứng dương tính (+) bằng thuốc ức chế D2 có thể làm nặng thêm triệu chứng âm tính (-)?
+A. Do thuốc ức chế cả thụ thể D2 ở vùng trán trước
+B. Do thuốc gây tăng tiết Prolactin
+C. Do thuốc gây hội chứng Parkinson
+D. Do thuốc ức chế tái thu hồi Serotonin
+Đáp án: A
+
+Câu 31: Theo tài liệu, một người được coi là có sức khỏe tâm thần bình thường khi đảm bảo được sự bình thường của bao nhiêu yếu tố?
+A. 1 yếu tố: Cảm xúc
+B. 2 yếu tố: Cảm xúc và Suy nghĩ
+C. 3 yếu tố: Cảm xúc, Suy nghĩ và Hành vi
+D. 4 yếu tố: Cảm xúc, Suy nghĩ, Hành vi và Nhận thức
+Đáp án: C
+
+Câu 32: Bệnh tâm thần phân liệt hiếm khi khởi phát ở độ tuổi nào?
+A. Trước 10 tuổi và sau 60 tuổi
+B. Từ 10 đến 20 tuổi
+C. Từ 20 đến 40 tuổi
+D. Từ 40 đến 60 tuổi
+Đáp án: A
+
+Câu 33: Case lâm sàng: Một bệnh nhân bị nấc cụt kéo dài và không đáp ứng với các biện pháp thông thường. Thuốc an thần kinh cổ điển nào có thể được chỉ định trong trường hợp này?
+A. Haloperidol
+B. Clopromazin
+C. Sulpirid
+D. Olanzapin
+Đáp án: B
+
+Câu 34: Thuốc Droperidol thường được phối hợp với thuốc nào để sử dụng trong gây mê?
+A. Một thuốc SSRI
+B. Một thuốc Benzodiazepin
+C. Fentanyl (một Opioid)
+D. Paracetamol
+Đáp án: C
+
+Câu 35: So với Haloperidol, Risperidon có nguy cơ gây triệu chứng Parkinson (hội chứng ngoại tháp) như thế nào?
+A. Cao hơn
+B. Tương đương
+C. Thấp hơn
+D. Không gây ra
+Đáp án: C
+
+Câu 36: Theo sơ đồ phân loại, các thuốc chống trầm cảm được chia thành mấy nhóm chính dựa trên cơ chế tác dụng?
+A. 2 nhóm: Ức chế tái thu hồi và Ức chế MAO
+B. 3 nhóm: SSRI, SNRI/TCA, và MAOI
+C. 4 nhóm: SSRI, TCA, SNRI, và MAOI
+D. 2 nhóm: Cổ điển và Thế hệ mới
+Đáp án: B
+
+Câu 37: Case lâm sàng: Một bệnh nhân được chẩn đoán rối loạn hoảng sợ (sợ độ cao) và được chỉ định dùng thuốc. Nhóm thuốc nào là lựa chọn phù hợp theo tài liệu?
+A. Thuốc chống trầm cảm ba vòng (TCA)
+B. Thuốc ức chế MAO (MAOI)
+C. Thuốc ức chế chọn lọc thu hồi Serotonin (SSRI)
+D. Thuốc an thần kinh cổ điển
+Đáp án: C
+
+Câu 38: Tại sao thuốc chống trầm cảm ba vòng (TCA) lại có tên gọi như vậy?
+A. Vì chúng tác động lên 3 loại thụ thể
+B. Vì chúng được phát minh bởi 3 nhà khoa học
+C. Vì cấu trúc hóa học của chúng đều có 3 vòng benzen
+D. Vì chúng cần 3 tuần để phát huy tác dụng
+Đáp án: C
+
+Câu 39: Tác dụng phụ gây giảm trí nhớ của nhóm TCA có liên quan đến việc ức chế thụ thể nào?
+A. Thụ thể H1
+B. Thụ thể D2
+C. Thụ thể α-adrenergic
+D. Thụ thể Muscarinic
+Đáp án: D
+
+Câu 40: Tại sao nhóm thuốc ức chế MAO (MAOI) hiện nay hiếm khi được sử dụng và thường là lựa chọn cuối cùng?
+A. Vì giá thành quá cao
+B. Vì hiệu quả không cao và có nhiều tương tác nghiêm trọng
+C. Vì chỉ có dạng tiêm
+D. Vì gây nghiện mạnh
+Đáp án: B
+
+Câu 41: Biểu hiện nào sau đây thuộc về hội chứng Serotonin?
+A. Hạ huyết áp, nhịp tim chậm, ngủ lịm
+B. Tăng huyết áp, nhịp tim nhanh, rung giật cơ
+C. Da khô, táo bón, bí tiểu
+D. Hoang tưởng, ảo giác, kích động
+Đáp án: B
+
+Câu 42: Dựa vào bảng so sánh, hai thuốc nào sau đây có tác dụng an thần (kháng H1) mạnh tương đương nhau?
+A. Haloperidol và Risperidon
+B. Sulpirid và Olanzapin
+C. Clopromazin và Olanzapin
+D. Haloperidol và Sulpirid
+Đáp án: C
+
+Câu 43: Case lâm sàng: Một bệnh nhân nam 28 tuổi đang điều trị bằng thuốc an thần kinh và có biểu hiện vú to (gynecomastia). Tác dụng phụ này rất có thể do cơ chế nào gây ra?
+A. Tăng nồng độ Prolactin do ức chế thụ thể D2 ở tuyến yên
+B. Tăng nồng độ Estrogen
+C. Ức chế thụ thể 5HT2A
+D. Ức chế thụ thể H1
+Đáp án: A
+
+Câu 44: Thang điểm nào sau đây được sử dụng để hỗ trợ chẩn đoán và theo dõi điều trị trầm cảm tại Việt Nam, với ngưỡng chẩn đoán từ 14 điểm trở lên?
+A. Thang điểm HAM-D
+B. Thang điểm MADRS
+C. Test BECK
+D. Thang điểm PANSS
+Đáp án: C
+
+Câu 45: Theo thang điểm Hamilton (HAM-D), mức điểm nào tương ứng với trầm cảm nặng?
+A. 8 - 13
+B. 14 - 18
+C. 19 - 22
+D. Trên 23
+Đáp án: C
+
+Câu 46: Cơ chế tác dụng chính nào được xem là có hiệu quả cao nhất trong các thuốc chống trầm cảm hiện nay?
+A. Ức chế men MAO-A
+B. Ức chế thu hồi các chất dẫn truyền thần kinh (NE, serotonin)
+C. Đối kháng thụ thể 5HT2A
+D. Đối kháng thụ thể D2
+Đáp án: B
+
+Câu 47: Tác dụng phụ nào sau đây đặc trưng cho nhóm SNRI nhưng ít gặp ở nhóm SSRI?
+A. Buồn nôn, tiêu chảy
+B. Rối loạn chức năng tình dục
+C. Tăng huyết áp và nhịp tim
+D. Mất ngủ
+Đáp án: C
+
+Câu 48: Chất nào là cơ chất chính của enzyme MAO-B?
+A. Serotonin
+B. Norepinephrin
+C. Tyramin
+D. Dopamin
+Đáp án: D
+
+Câu 49: Mục tiêu của việc điều trị bệnh tâm thần phân liệt là gì?
+A. Điều trị khỏi hoàn toàn bệnh
+B. Làm chậm tiến triển của bệnh
+C. Chỉ điều trị triệu chứng dương tính
+D. Ngăn ngừa bệnh di truyền cho thế hệ sau
+Đáp án: B
+
+Câu 50: Tác dụng phụ nào có thể xảy ra khi thuốc hướng thần ức chế thụ thể beta-adrenergic?
+A. Hạ huyết áp tư thế
+B. Khô miệng, giảm trí nhớ
+C. Chậm nhịp tim, co thắt phế quản, rối loạn chuyển hóa
+D. Tăng tiết nước bọt
+Đáp án: C
+
+Câu 51: Case lâm sàng: Một bệnh nhân bị trầm cảm đang dùng Fluoxetine (SSRI) nhưng không thấy cải thiện sau một thời gian điều trị đủ liều. Hướng xử trí tiếp theo phù hợp là gì?
+A. Tăng liều Fluoxetine lên gấp đôi ngay lập tức
+B. Ngừng ngay Fluoxetine và không điều trị gì thêm
+C. Đổi sang một loại thuốc khác trong cùng nhóm SSRI
+D. Phối hợp ngay lập tức với một thuốc MAOI
+Đáp án: C
+
+Câu 52: Thuốc an thần kinh chủ yếu được định nghĩa là gì?
+A. Thuốc dùng cho mọi bệnh nhân có rối loạn lo âu
+B. Thuốc an thần, gây ngủ thông thường
+C. Thuốc mà bệnh nhân tâm thần (loạn thần) vào viện thì phải dùng
+D. Thuốc chỉ dùng để điều trị triệu chứng âm tính
+Đáp án: C
+
+Câu 53: Sự khác biệt cốt lõi về cơ chế tác dụng giữa thuốc an thần kinh cổ điển và thuốc an thần kinh mới là gì?
+A. Nhóm cổ điển tác dụng chủ yếu trên 5HT2A, nhóm mới tác dụng trên D2
+B. Nhóm cổ điển tác dụng chủ yếu trên D2, nhóm mới tác dụng chủ yếu trên 5HT2A
+C. Nhóm cổ điển gây ngủ nhiều hơn nhóm mới
+D. Nhóm mới không có tác dụng phụ
+Đáp án: B
+
+Câu 54: Case lâm sàng: Một bệnh nhân người lớn được chẩn đoán mắc Rối loạn ám ảnh cưỡng chế (OCD). Nhóm thuốc nào sau đây có chỉ định cho tình trạng này?
+A. Thuốc ức chế MAO (MAOI)
+B. Thuốc an thần kinh cổ điển
+C. Thuốc chống trầm cảm ba vòng (TCA)
+D. Thuốc ức chế chọn lọc thu hồi Serotonin (SSRI)
+Đáp án: D
+
+Câu 55: Tác dụng phụ nào của Olanzapine làm cho thuốc này cần được theo dõi cẩn thận ở bệnh nhân có nguy cơ đái tháo đường hoặc rối loạn mỡ máu?
+A. Tác dụng kháng H1 mạnh
+B. Tác dụng kháng Muscarinic
+C. Tác dụng ức chế thụ thể β3 gây rối loạn chuyển hóa
+D. Tác dụng ức chế D2 ở tuyến yên
+Đáp án: C
+
+Câu 56: Tại sao không nên đưa adrenalin hay noradrenalin trực tiếp vào cơ thể để điều trị trầm cảm?
+A. Vì chúng quá đắt tiền
+B. Vì chúng không qua được hàng rào máu não
+C. Vì chúng gây nghiện
+D. Vì chúng bị phân hủy quá nhanh
+Đáp án: B
+
+Câu 57: Theo thang điểm MADRS, một bệnh nhân có 25 điểm sẽ được xếp vào mức độ trầm cảm nào?
+A. Không có trầm cảm
+B. Trầm cảm nhẹ
+C. Trầm cảm vừa
+D. Trầm cảm nặng
+Đáp án: C
+
+Câu 58: Amitriptyline và Imipramine thuộc phân nhóm nào của TCA?
+A. Tertiary TCAs (TCA bậc ba)
+B. Secondary TCAs (TCA bậc hai)
+C. Atypical TCAs (TCA không điển hình)
+D. Natural TCAs (TCA tự nhiên)
+Đáp án: A
+
+Câu 59: Trong điều trị tâm thần phân liệt, thuốc an thần kinh thứ yếu là gì?
+A. Là thuốc bắt buộc phải dùng cho mọi bệnh nhân
+B. Là các thuốc an thần, gây ngủ có thể dùng kèm
+C. Là các thuốc thế hệ mới như Olanzapine
+D. Là các vitamin và khoáng chất
+Đáp án: B
+
+Câu 60: Rối loạn cảm xúc trong tâm thần phân liệt có thể bao gồm những biểu hiện nào?
+A. Chỉ có biểu hiện hưng phấn, kích động
+B. Chỉ có biểu hiện buồn bã, thờ ơ, lãnh đạm
+C. Cả biểu hiện hưng phấn (+) và trầm cảm (-)
+D. Không có rối loạn cảm xúc
+Đáp án: C
+
+Câu 61: Việc ức chế thụ thể D2 ở vùng trán trước bằng thuốc an thần kinh cổ điển có thể dẫn đến hậu quả gì?
+A. Cải thiện triệu chứng âm tính
+B. Gây nặng hơn triệu chứng âm tính
+C. Gây hội chứng Parkinson
+D. Tăng tiết Prolactin
+Đáp án: B
+
+Câu 62: Rối loạn suy nghĩ trong tâm thần phân liệt có thể bao gồm những biểu hiện nào?
+A. Chỉ có ảo giác
+B. Chỉ có hoang tưởng
+C. Chỉ có ảo thanh
+D. Có thể bao gồm ảo giác, hoang tưởng, ảo thanh
+Đáp án: D
+
+Câu 63: Case lâm sàng: Một bệnh nhân 24 tuổi có biểu hiện hoang tưởng bị hại, nghe thấy tiếng nói xui khiến trong đầu, đồng thời trở nên thu mình, ít nói và không quan tâm đến vệ sinh cá nhân. Các triệu chứng này đã kéo dài 8 tháng. Chẩn đoán phù hợp nhất là gì?
+A. Giai đoạn trầm cảm chủ lực
+B. Rối loạn lo âu lan tỏa
+C. Bệnh tâm thần phân liệt
+D. Rối loạn lưỡng cực
+Đáp án: C
+
+Câu 64: So sánh tác dụng ức chế thụ thể D2 của Sulpirid ở liều cao (≥600mg) và liều thấp (≤200mg)?
+A. Liều cao và liều thấp đều ức chế D2 như nhau
+B. Liều cao ức chế D2, liều thấp không ức chế D2
+C. Liều thấp ức chế D2 mạnh hơn liều cao
+D. Cả hai liều đều không ức chế D2
+Đáp án: B
+
+Câu 65: Ngoài tác dụng an thần, buồn ngủ, việc ức chế thụ thể H1 còn có thể được ứng dụng để làm gì?
+A. Chống nôn do say tàu xe
+B. Tăng trí nhớ
+C. Giảm cân
+D. Tăng huyết áp
+Đáp án: A
+
+Câu 66: Trong cơ chế tác dụng của thuốc chống trầm cảm, Desipramin và maprotilin tác động vào khâu nào trong sơ đồ synap?
+A. Ức chế men MAO
+B. Ức chế thụ thể 5-HT
+C. Ức chế kênh thu hồi Norepinephrin (NE)
+D. Ức chế kênh thu hồi 5-HT
+Đáp án: C
+
+Câu 67: Nhóm thuốc SNRI được coi là lựa chọn hàng thứ mấy (line) trong điều trị trầm cảm?
+A. Hàng đầu (First line)
+B. Hàng thứ hai (Second line)
+C. Hàng cuối cùng (Last line)
+D. Không được sử dụng
+Đáp án: B
+
+Câu 68: Case lâm sàng: Một bệnh nhân đang điều trị bằng thuốc ức chế MAO (MAOI) được khuyên phải tránh các loại thực phẩm nào?
+A. Rau xanh và trái cây tươi
+B. Thịt gà và cơm trắng
+C. Cá trích và các thực phẩm lên men
+D. Sữa và các sản phẩm từ sữa chưa lên men
+Đáp án: C
+
+Câu 69: Desipramine và Nortriptyline thuộc phân nhóm nào của TCA?
+A. Tertiary TCAs (TCA bậc ba)
+B. Secondary TCAs (TCA bậc hai)
+C. Atypical TCAs (TCA không điển hình)
+D. SNRI
+Đáp án: B
+
+Câu 70: Tỷ lệ mắc bệnh tâm thần phân liệt trong dân số là bao nhiêu?
+A. 0.1%
+B. 1%
+C. 5%
+D. 10%
+Đáp án: B
+
+Câu 71: Có sự khác biệt về tỷ lệ mắc bệnh tâm thần phân liệt giữa nam và nữ không?
+A. Nam mắc nhiều hơn nữ
+B. Nữ mắc nhiều hơn nam
+C. Tỷ lệ bệnh giống nhau ở nam và nữ
+D. Chưa có dữ liệu
+Đáp án: C
+
+Câu 72: Case lâm sàng: Một bệnh nhân đang dùng Olanzapine phàn nàn rằng anh ta cảm thấy rất buồn ngủ suốt cả ngày. Tác dụng phụ này là do Olanzapine ức chế mạnh thụ thể nào?
+A. Thụ thể D2
+B. Thụ thể 5HT2A
+C. Thụ thể H1
+D. Thụ thể α-adrenergic
+Đáp án: C
+
+Câu 73: Theo ICD-10, 3 triệu chứng cốt lõi và phổ biến nhất của trầm cảm là gì?
+A. Tự ti, cảm giác tội lỗi, nhìn tương lai bi quan
+B. Khí sắc trầm, mất mọi quan tâm thích thú, giảm hoạt động/tăng mệt mỏi
+C. Rối loạn giấc ngủ, ăn không ngon, ý tưởng tự sát
+D. Giảm tập trung, giảm tự trọng, mất khả năng tình dục
+Đáp án: B
+
+Câu 74: Theo thang điểm MADRS, mức điểm nào tương ứng với trầm cảm nhẹ?
+A. 0 - 6
+B. 7 - 19
+C. 20 - 34
+D. 35 - 60
+Đáp án: B
+
+Câu 75: Trong cơ chế bệnh sinh của tâm thần phân liệt, thụ thể 5HT2A tập trung chủ yếu ở đâu?
+A. Hệ viền
+B. Nhân xám trung ương
+C. Tuyến yên
+D. Vùng trán trước
+Đáp án: D
+
+Câu 76: So với Haloperidol, Olanzapine có nguy cơ gây tăng Prolactin như thế nào?
+A. Cao hơn
+B. Thấp hơn
+C. Tương đương
+D. Không gây ra
+Đáp án: B
+
+Câu 77: Venlafaxine và Desvenlafaxine khác nhau ở điểm nào về cấu trúc hóa học?
+A. Venlafaxine có thêm nhóm Clo
+B. Desvenlafaxine là dạng bậc hai của Venlafaxine
+C. Desvenlafaxine thiếu một nhóm Methyl (CH3​) so với Venlafaxine 
+D. Không có sự khác biệt
+Đáp án: C
+
+Câu 78: Chỉ định nào sau đây là của thuốc chống trầm cảm ba vòng (TCA) nhưng không phải của SSRI?
+A. Điều trị trầm cảm
+B. Điều trị rối loạn hoảng sợ
+C. Điều trị đái dầm
+D. Điều trị rối loạn lo âu xã hội
+Đáp án: C
+
+Câu 79: Lý do chính cho sự phát triển của Fluoxetine (SSRI) là gì?
+A. Để tạo ra một loại thuốc rẻ hơn TCA
+B. Để tìm kiếm các thuốc có tác dụng chọn lọc hơn và giảm tác dụng phụ so với TCA
+C. Để điều trị tâm thần phân liệt
+D. Để tạo ra thuốc có tác dụng nhanh hơn MAOI
+Đáp án: B
+
+Câu 80: Case lâm sàng: Một bệnh nhân tâm thần phân liệt chủ yếu có các triệu chứng như co rúm, không nói, không vận động. Đây là biểu hiện của nhóm triệu chứng nào?
+A. Triệu chứng dương tính
+B. Triệu chứng âm tính
+C. Triệu chứng ngoại tháp
+D. Triệu chứng kháng cholinergic
+Đáp án: B
+
+Câu 81: Duloxetine thuộc nhóm thuốc nào?
+A. SSRI
+B. TCA
+C. SNRI
+D. MAOI
+Đáp án: C
+
+Câu 82: Một người có "suy nghĩ phải bình thường" nghĩa là gì theo bối cảnh bài giảng?
+A. Không có những suy nghĩ tiêu cực
+B. Có chỉ số IQ cao
+C. Không có các rối loạn như ảo giác, hoang tưởng
+D. Luôn suy nghĩ logic
+Đáp án: C
+
+Câu 83: So sánh nguy cơ gây hạ huyết áp tư thế của Clopromazin và Haloperidol?
+A. Haloperidol cao hơn
+B. Clopromazin cao hơn
+C. Tương đương nhau
+D. Cả hai đều không gây ra
+Đáp án: B
+
+Câu 84: Thuốc chống trầm cảm đầu tiên được phát hiện thuộc nhóm nào?
+A. SSRI
+B. TCA
+C. SNRI
+D. MAOI
+Đáp án: D
+
+Câu 85: Ngoài trầm cảm, SSRI còn được chỉ định cho rối loạn căng thẳng sau chấn thương (PTSD) không?
+A. Có
+B. Không
+C. Chỉ dành cho trẻ em
+D. Chỉ khi phối hợp với TCA
+Đáp án: A
+
+Câu 86: Thuốc an thần kinh nào trong bảng có hoạt tính ức chế thụ thể D2 mạnh nhất (4+)?
+A. Olanzapin và Risperidon
+B. Clopromazin và Haloperidol
+C. Sulpirid và Risperidon
+D. Chỉ có Haloperidol
+Đáp án: B
+
+Câu 87: Theo cơ chế bệnh sinh, thiếu hụt Serotonin và/hoặc Norepinephrin sẽ dẫn đến bệnh gì?
+A. Tâm thần phân liệt
+B. Trầm cảm
+C. Rối loạn ám ảnh cưỡng chế
+D. Bệnh Parkinson
+Đáp án: B
+
+Câu 88: Thuốc an thần kinh không điển hình (mới) có ưu thế trong việc điều trị nhóm triệu chứng nào của tâm thần phân liệt?
+A. Chỉ triệu chứng dương tính
+B. Triệu chứng âm tính
+C. Triệu chứng nhận thức
+D. Triệu chứng ngoại tháp
+Đáp án: B
+
+Câu 89: Bệnh nhân đang dùng Clopromazin cần được dặn dò điều gì khi thay đổi tư thế từ nằm sang đứng?
+A. Uống nhiều nước
+B. Thay đổi tư thế từ từ để tránh tụt huyết áp
+C. Nhắm mắt lại
+D. Nín thở trong vài giây
+Đáp án: B
+
+Câu 90: "Khí sắc trầm" là một thuật ngữ mô tả trạng thái nào?
+A. Cảm giác buồn bã, chán nản kéo dài 
+B. Cảm giác tức giận, cáu gắt
+C. Cảm giác lo lắng, bồn chồn
+D. Cảm giác hưng phấn quá mức
+Đáp án: A
+
+Câu 91: Mục tiêu tác động chính của thuốc chống loạn thần là làm giảm hoạt động của hệ nào?
+A. Hệ Serotoninergic
+B. Hệ Dopaminergic
+C. Hệ Adrenergic
+D. Hệ Cholinergic
+Đáp án: B
+
+Câu 92: Tại sao một số thuốc chống trầm cảm và an thần kinh lại gây tăng cân?
+A. Do tác dụng kháng Histamin H1
+B. Do tác dụng kháng Dopamin D2
+C. Do ức chế tái thu hồi Serotonin
+D. Do ức chế men MAO
+Đáp án: A
+
+Câu 93: Một bệnh nhân bị trầm cảm có ý tưởng và hành vi tự sát. Tình trạng này được xếp vào mức độ nào?
+A. Triệu chứng nhẹ, có thể tự khỏi
+B. Triệu chứng của rối loạn lo âu
+C. Một trong các triệu chứng nghiêm trọng của trầm cảm
+D. Tác dụng phụ của thuốc
+Đáp án: C
+
+Câu 94: So sánh tác dụng phụ kháng cholinergic (kháng M1) của Olanzapine và Risperidone?
+A. Risperidone mạnh hơn
+B. Olanzapine mạnh hơn
+C. Tương đương nhau
+D. Cả hai đều không có
+Đáp án: B
+
+Câu 95: Trong điều trị tâm thần phân liệt, thuốc an thần kinh có chữa khỏi được bệnh không?
+A. Có, nếu dùng đủ liều và đủ thời gian
+B. Không, chỉ làm chậm tiến triển bệnh
+C. Chỉ chữa khỏi triệu chứng dương tính
+D. Chỉ chữa khỏi triệu chứng âm tính
+Đáp án: B
+
+Câu 96: Tác dụng không mong muốn nào trên tim mạch là đáng lo ngại nhất khi dùng TCA?
+A. Nhịp tim nhanh
+B. Loạn nhịp tim
+C. Tăng huyết áp
+D. Hạ huyết áp
+Đáp án: B
+
+Câu 97: Rối loạn giấc ngủ chiếm tỷ lệ bao nhiêu phần trăm trong các triệu chứng trầm cảm?
+A. 20%
+B. 50%
+C. 80%
+D. 100%
+Đáp án: C
+
+Câu 98: Thuốc nào có tác dụng ức chế D2 ở hệ viền (điều trị TC (+)) và 5HT2A (điều trị TC (-)) đều ở mức mạnh (3+ trở lên)?
+A. Clopromazin
+B. Haloperidol
+C. Risperidon
+D. Sulpirid
+Đáp án: C
+
+Câu 99: Mục đích điều trị triệu chứng âm tính của tâm thần phân liệt là tác động vào thụ thể nào?
+A. Ức chế/hủy thụ thể 5HT2A
+B. Kích thích thụ thể 5HT2A
+C. Ức chế/hủy thụ thể D2
+D. Kích thích thụ thể D2
+Đáp án: A
+
+Câu 100: Case lâm sàng: Một bệnh nhân trầm cảm nặng đang dùng Amitriptyline (TCA). Bệnh nhân phàn nàn về việc nhìn mờ, khô miệng và đi tiểu khó. Các triệu chứng này do cơ chế nào?
+A. Tác dụng kháng Histaminic
+B. Tác dụng kháng Adrenergic
+C. Tác dụng kháng Muscarinic (kháng cholinergic)
+D. Tác dụng ức chế tái thu hồi Serotonin
+Đáp án: C
+</script>
+
+<script type="text/babel">
+const { useState, useEffect, useRef } = React;
+
+function parseQuizData(text) {
+    const lines = text.split('\n').map(l => l.trim()).filter(l => l);
+    const questions = [];
+    let currentQ = null;
+    let currentMode = 'question';
+
+    lines.forEach(line => {
+        const isQ = line.match(/^(?:Câu|Question)\s*(\d+)[^:\.\-]*[:\.\-]\s*(.*)/i);
+        const isOpt = line.match(/^([A-E])[\.\)\:\-\/]\s*(.*)/i);
+        const isAns = line.match(/^Đáp án\s*[:\.\-]?\s*([A-E])/i);
+        const isExp = line.match(/^Giải thích\s*[:\.\-]?\s*(.*)/i);
+
+        if (isQ && !isAns && !isExp) {
+            if (currentQ) questions.push(currentQ);
+            currentQ = { id: isQ[1], question: isQ[2] || '', options: {}, answer: '' };
+            currentMode = 'question';
+        } else if (currentQ) {
+            if (isAns) {
+                currentQ.answer = isAns[1].toUpperCase();
+                currentMode = 'answer';
+            } else if (isExp) {
+                currentMode = 'explanation';
+            } else if (isOpt && currentMode !== 'answer' && currentMode !== 'explanation') {
+                currentQ.options[isOpt[1].toUpperCase()] = isOpt[2].trim();
+                currentMode = 'options';
+            } else if (!line.match(/^(TRẮC NGHIỆM|DƯỢC LÝ CƠ BẢN|THUỐC HƯỚNG THẦN|THUỐC AN THẦN|THUỐC BÌNH THẦN|THUỐC TÊ|THUỐC NGỦ|RƯỢU|DƯỢC LÝ|A\.|B\.|C\.|D\.|E\.|PHẦN|Phần|BỆNH|SOẠN BY|TEAMDRCAT|\( Tài liệu|Tài liệu|Nghiêm cấm|\d+\.\d+|Mục|Chủ đề|Bảng|I\.|II\.|III\.|IV\.|V\.|VI\.|VII\.|VIII\.|Case|Tình huống|\[\.\.\.|Giải thích|Câu Hỏi Tổng Hợp|==========)/i)) {
+                if (currentMode === 'question') {
+                    currentQ.question += (currentQ.question ? '\n' : '') + line;
+                } else if (currentMode === 'options') {
+                    const keys = Object.keys(currentQ.options);
+                    if (keys.length > 0) {
+                        const lastKey = keys[keys.length - 1];
+                        currentQ.options[lastKey] += '\n' + line;
+                    }
+                } 
+            }
+        }
+    });
+    if (currentQ) questions.push(currentQ);
+    return questions;
+}
+
+const playCorrectSound = () => {
+    try {
+        const AudioContext = window.AudioContext || window.webkitAudioContext;
+        if (!AudioContext) return;
+        const ctx = new AudioContext();
+        const osc = ctx.createOscillator();
+        const gain = ctx.createGain();
+        osc.connect(gain);
+        gain.connect(ctx.destination);
+        osc.type = 'sine';
+        osc.frequency.setValueAtTime(600, ctx.currentTime);
+        osc.frequency.exponentialRampToValueAtTime(1200, ctx.currentTime + 0.1);
+        gain.gain.setValueAtTime(0.1, ctx.currentTime);
+        gain.gain.exponentialRampToValueAtTime(0.001, ctx.currentTime + 0.15);
+        osc.start(ctx.currentTime);
+        osc.stop(ctx.currentTime + 0.15);
+    } catch (e) { console.error(e); }
+};
+
+const playIncorrectSound = () => {
+    try {
+        const AudioContext = window.AudioContext || window.webkitAudioContext;
+        if (!AudioContext) return;
+        const ctx = new AudioContext();
+        const osc = ctx.createOscillator();
+        const gain = ctx.createGain();
+        osc.connect(gain);
+        gain.connect(ctx.destination);
+        osc.type = 'triangle';
+        osc.frequency.setValueAtTime(300, ctx.currentTime);
+        osc.frequency.exponentialRampToValueAtTime(150, ctx.currentTime + 0.2);
+        gain.gain.setValueAtTime(0.1, ctx.currentTime);
+        gain.gain.exponentialRampToValueAtTime(0.001, ctx.currentTime + 0.2);
+        osc.start(ctx.currentTime);
+        osc.stop(ctx.currentTime + 0.2);
+    } catch (e) { console.error(e); }
+};
+
+function App() {
+    const [appState, setAppState] = useState('intro');
+    const [questions, setQuestions] = useState([]);
+    const [currentIndex, setCurrentIndex] = useState(0);
+    const [answers, setAnswers] = useState({});
+    const [flagged, setFlagged] = useState(new Set());
+    const [timeRemaining, setTimeRemaining] = useState(0); 
+    const [showMatrix, setShowMatrix] = useState(false);
+    const [isPaused, setIsPaused] = useState(false);
+    const [isDarkMode, setIsDarkMode] = useState(false);
+    const [isSoundEnabled, setIsSoundEnabled] = useState(true);
+    
+    const scrollContainerRef = useRef(null);
+
+    useEffect(() => {
+        const rawData = document.getElementById('quizData').textContent || '';
+        const parsedQs = parseQuizData(rawData);
+        setQuestions(parsedQs);
+        setTimeRemaining(parsedQs.length * 60);
+    }, []);
+
+    useEffect(() => {
+        if (appState === 'result' && scrollContainerRef.current) {
+            scrollContainerRef.current.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+    }, [appState]);
+
+    useEffect(() => {
+        let timer;
+        if (appState === 'quiz' && !isPaused && timeRemaining > 0) {
+            timer = setInterval(() => setTimeRemaining(p => p - 1), 1000);
+        } else if (timeRemaining <= 0 && appState === 'quiz') {
+            setAppState('result');
+        }
+        return () => clearInterval(timer);
+    }, [appState, timeRemaining, isPaused]);
+
+    useEffect(() => {
+        if (isDarkMode) document.documentElement.classList.add('dark');
+        else document.documentElement.classList.remove('dark');
+    }, [isDarkMode]);
+
+    const formatTime = (seconds) => {
+        const h = Math.floor(seconds / 3600);
+        const m = Math.floor((seconds % 3600) / 60);
+        const s = seconds % 60;
+        if (h > 0) return `${h}:${m.toString().padStart(2, '0')}:${s.toString().padStart(2, '0')}`;
+        return `${m.toString().padStart(2, '0')}:${s.toString().padStart(2, '0')}`;
+    };
+
+    const startQuiz = () => {
+        if (questions.length === 0) {
+            alert("Lỗi tải dữ liệu câu hỏi. Vui lòng kiểm tra lại đoạn Text.");
+            return;
+        }
+        setAppState('quiz');
+        setAnswers({});
+        setFlagged(new Set());
+        setTimeRemaining(questions.length * 60);
+        setCurrentIndex(0);
+        setIsPaused(false);
+    };
+
+    const restartQuiz = () => {
+        setAppState('intro');
+        setAnswers({});
+        setFlagged(new Set());
+        setTimeRemaining(questions.length * 60);
+        setCurrentIndex(0);
+        setShowMatrix(false);
+        if (scrollContainerRef.current) scrollContainerRef.current.scrollTo({ top: 0 });
+    };
+
+    const togglePause = () => {
+        if (appState === 'quiz') setIsPaused(!isPaused);
+    };
+
+    const handleSelectAnswer = (key) => {
+        if (answers[currentIndex] || appState !== 'quiz' || isPaused) return;
+        
+        const isCorrect = questions[currentIndex].answer === key;
+        if (isSoundEnabled) {
+            if (isCorrect) {
+                playCorrectSound();
+            } else {
+                playIncorrectSound();
+            }
+        }
+        
+        setAnswers(prev => ({ ...prev, [currentIndex]: key }));
+    };
+
+    const toggleFlag = () => {
+        const newFlagged = new Set(flagged);
+        if (newFlagged.has(currentIndex)) newFlagged.delete(currentIndex);
+        else newFlagged.add(currentIndex);
+        setFlagged(newFlagged);
+    };
+
+    const calculateScore = () => questions.reduce((acc, q, i) => (answers[i] === q.answer ? acc + 1 : acc), 0);
+
+    const getEncouragement = () => {
+        if (questions.length === 0) return null;
+        const score = calculateScore();
+        const percent = score / questions.length;
+        if (percent >= 0.9) return { title: "Kiến Thức Tuyệt Vời!", text: "Bạn nắm rất vững chuyên đề này. Chúc mừng bạn!", icon: "fa-vial-circle-check", color: "text-violet-700 dark:text-violet-300 bg-violet-100 dark:bg-violet-900/40 border-violet-300 dark:border-violet-700" };
+        if (percent >= 0.7) return { title: "Kết Quả Khá Tốt!", text: "Kiến thức của bạn hoạt động rất ổn định. Hãy xem lại vài câu sai nhé.", icon: "fa-check-circle", color: "text-blue-600 dark:text-blue-300 bg-blue-50 dark:bg-blue-900/40 border-blue-200 dark:border-blue-700" };
+        if (percent >= 0.5) return { title: "Cần Bổ Sung Thêm!", text: "Bạn cần nạp thêm kiến thức để xử lý các câu hỏi phức tạp hơn nhé!", icon: "fa-book-medical", color: "text-amber-600 dark:text-amber-400 bg-amber-50 dark:bg-amber-900/40 border-amber-200 dark:border-amber-700" };
+        return { title: "Cần Cố Gắng Hơn!", text: "Đừng nản chí! Hãy ôn tập lại kỹ lý thuyết nhé!", icon: "fa-triangle-exclamation", color: "text-red-600 dark:text-red-400 bg-red-50 dark:bg-red-900/40 border-red-200 dark:border-red-700" };
+    };
+
+    const renderQuizContent = () => {
+        if (isPaused) {
+            return (
+                <div className="glass-panel rounded-3xl p-16 text-center shadow-2xl animate-in fade-in zoom-in duration-300 mt-10">
+                    <div className="w-24 h-24 bg-blue-50 dark:bg-blue-900/30 text-blue-600 dark:text-blue-400 rounded-full flex items-center justify-center mx-auto mb-8 shadow-inner">
+                        <i className="fa-solid fa-pause text-5xl"></i>
+                    </div>
+                    <h2 className="text-3xl font-black text-slate-800 dark:text-slate-100 mb-4">Bài thi đang tạm dừng</h2>
+                    <button onClick={togglePause} className="btn-gradient text-white px-12 py-4 rounded-2xl font-bold text-xl shadow-lg shadow-blue-300/50 dark:shadow-none hover:shadow-blue-400/50 transition-all">Tiếp tục ngay</button>
+                </div>
+            );
+        }
+
+        if (appState === 'result') {
+            const msg = getEncouragement();
+            return (
+                <div className="space-y-8 animate-in slide-in-from-bottom-8 duration-500 mt-4">
+                    <div className="glass-panel p-10 md:p-12 rounded-[2rem] text-center shadow-2xl relative overflow-hidden border-t-4 border-t-blue-500">
+                        <div className="w-24 h-24 bg-gradient-to-br from-blue-500 to-violet-500 text-white rounded-full flex items-center justify-center text-5xl mx-auto mb-6 shadow-xl border-4 border-white dark:border-slate-800">
+                            <i className="fa-solid fa-shield-halved text-4xl"></i>
+                        </div>
+                        <h2 className="text-3xl font-black text-slate-800 dark:text-slate-100 mb-6">Hoàn thành bài test!</h2>
+                        
+                        {msg && (
+                            <div className={`p-6 rounded-2xl border mb-8 flex flex-col items-center gap-2 ${msg.color} bg-opacity-70 backdrop-blur-sm`}>
+                                <i className={`fa-solid ${msg.icon} text-4xl mb-1 opacity-80`}></i>
+                                <h3 className="text-xl font-black uppercase tracking-wide">{msg.title}</h3>
+                                <p className="text-base font-medium opacity-90 max-w-lg">{msg.text}</p>
+                            </div>
+                        )}
+                        
+                        <div className="flex flex-col items-center gap-1 mb-8">
+                            <div className="flex items-baseline gap-2">
+                                <span className="text-8xl font-black bg-clip-text text-transparent bg-gradient-to-r from-blue-600 to-violet-500 tracking-tighter">{calculateScore()}</span>
+                                <span className="text-2xl font-bold text-slate-400 dark:text-slate-500">/ {questions.length}</span>
+                            </div>
+                            <p className="text-slate-400 font-bold uppercase tracking-widest text-xs">Điểm số của bạn</p>
+                        </div>
+                        
+                        <div className="grid grid-cols-2 md:grid-cols-4 gap-3 mb-10">
+                            <div className="glass-panel p-4 rounded-2xl border-green-200 dark:border-green-800/50">
+                                <p className="text-[10px] font-black text-green-600 dark:text-green-400 uppercase mb-1">Đúng</p>
+                                <p className="text-2xl font-black text-green-700 dark:text-green-300">{calculateScore()}</p>
+                            </div>
+                            <div className="glass-panel p-4 rounded-2xl border-red-200 dark:border-red-800/50">
+                                <p className="text-[10px] font-black text-red-600 dark:text-red-400 uppercase mb-1">Sai</p>
+                                <p className="text-2xl font-black text-red-700 dark:text-red-300">{Object.keys(answers).length - calculateScore()}</p>
+                            </div>
+                            <div className="glass-panel p-4 rounded-2xl border-slate-200 dark:border-slate-600">
+                                <p className="text-[10px] font-black text-slate-500 dark:text-slate-400 uppercase mb-1">Bỏ qua</p>
+                                <p className="text-2xl font-black text-slate-600 dark:text-slate-300">{questions.length - Object.keys(answers).length}</p>
+                            </div>
+                            <div className="glass-panel p-4 rounded-2xl border-blue-200 dark:border-blue-800/50">
+                                <p className="text-[10px] font-black text-blue-600 dark:text-blue-400 uppercase mb-1">Cờ</p>
+                                <p className="text-2xl font-black text-blue-700 dark:text-blue-300">{flagged.size}</p>
+                            </div>
+                        </div>
+
+                        <div className="mt-8 mb-8 p-6 bg-white/40 dark:bg-slate-900/40 rounded-2xl border border-slate-200/50 dark:border-slate-800/60 flex flex-col items-center gap-3">
+                            <div className="w-16 h-16 bg-white dark:bg-slate-800 text-blue-500 dark:text-blue-400 rounded-full flex items-center justify-center text-3xl shadow-sm mb-2">
+                                <i className="fa-solid fa-medal"></i>
+                            </div>
+                            <h3 className="text-xl font-black text-slate-800 dark:text-slate-200">Cảm ơn bạn đã hoàn thành bài thi!</h3>
+                            <p className="text-slate-600 dark:text-slate-300 font-medium text-center">Chúc bạn ôn tập thật tốt và đạt kết quả cao trong kỳ thi sắp tới.</p>
+                            <div className="mt-3 p-4 glass-panel rounded-xl flex items-center gap-3 text-left w-full max-w-lg shadow-sm border-l-4 border-l-blue-500">
+                                <i className="fa-solid fa-circle-info text-blue-500 text-2xl"></i>
+                                <span className="text-sm font-medium text-slate-700 dark:text-slate-300 leading-snug">Bạn có thể tra cứu giải thích đáp án chi tiết ở file PDF do TEAMDRCAT biên soạn</span>
+                            </div>
+                        </div>
+                        
+                        <div className="flex flex-col sm:flex-row gap-3">
+                            <button onClick={restartQuiz} className="flex-1 bg-slate-900 dark:bg-slate-700 hover:bg-slate-800 dark:hover:bg-slate-600 text-white text-lg font-bold py-4 rounded-xl flex items-center justify-center gap-2 transition-all shadow-lg hover:shadow-slate-500/30 dark:shadow-none uppercase tracking-wide">
+                                <i className="fa-solid fa-rotate-right text-xl"></i> Làm lại test
+                            </button>
+                            <button onClick={() => { setAppState('review'); setCurrentIndex(0); }} className="flex-1 bg-blue-100 dark:bg-blue-900/40 hover:bg-blue-200 dark:hover:bg-blue-800/60 text-blue-700 dark:text-blue-300 text-lg font-bold py-4 rounded-xl flex items-center justify-center gap-2 transition-all uppercase tracking-wide">
+                                <i className="fa-solid fa-eye text-xl"></i> Xem lại bài làm
+                            </button>
+                        </div>
+                        
+                    </div>
+                </div>
+            );
+        }
+
+        if (appState === 'review') {
+            return (
+                <div className="space-y-6 animate-in fade-in duration-300">
+                    <div className="glass-panel p-4 rounded-2xl border-l-4 border-l-orange-400 flex items-center justify-between shadow-md sticky top-0 z-20">
+                        <h2 className="text-lg font-black text-orange-600 dark:text-orange-400 uppercase tracking-tight"><i className="fa-solid fa-list-check mr-2"></i> Danh sách tất cả câu hỏi</h2>
+                    </div>
+                    
+                    {questions.length > 0 && questions.map((q, index) => {
+                        const isSelected = !!answers[index];
+                        const isCorrect = answers[index] === q.answer;
+                        
+                        let qStatus = <span className="text-slate-500 dark:text-slate-400 font-bold text-sm"><i className="fa-solid fa-minus mr-1"></i>Chưa trả lời</span>;
+                        let qTagClass = "px-4 py-1.5 rounded-lg text-xs font-black uppercase tracking-widest text-white shadow-sm bg-slate-400 dark:bg-slate-600";
+                        let qBoxClass = "glass-panel rounded-[1.5rem] shadow-lg p-6 md:p-8 relative overflow-hidden";
+
+                        if (isSelected) {
+                            if (isCorrect) {
+                                qStatus = <span className="text-green-600 dark:text-green-400 font-bold text-sm"><i className="fa-solid fa-check mr-1"></i>Đúng</span>;
+                                qTagClass = "px-4 py-1.5 rounded-lg text-xs font-black uppercase tracking-widest text-white shadow-sm bg-green-500 dark:bg-green-600";
+                                qBoxClass = "glass-panel rounded-[1.5rem] shadow-lg border-l-4 border-l-green-500 p-6 md:p-8 relative overflow-hidden";
+                            } else {
+                                qStatus = <span className="text-red-600 dark:text-red-400 font-bold text-sm"><i className="fa-solid fa-xmark mr-1"></i>Sai</span>;
+                                qTagClass = "px-4 py-1.5 rounded-lg text-xs font-black uppercase tracking-widest text-white shadow-sm bg-red-500 dark:bg-red-600";
+                                qBoxClass = "glass-panel rounded-[1.5rem] shadow-lg border-l-4 border-l-red-500 p-6 md:p-8 relative overflow-hidden";
+                            }
+                        }
+                        
+                        return (
+                            <div key={index} id={`review-q-${index}`} className={qBoxClass}>
+                                <div className="flex justify-between items-center mb-6">
+                                    <div className="flex items-center gap-3">
+                                        <span className={qTagClass}>Câu {q.id}</span>
+                                        {qStatus}
+                                    </div>
+                                </div>
+                                <h3 className="text-lg md:text-xl font-bold text-slate-800 dark:text-slate-100 leading-snug mb-6 whitespace-pre-wrap">{q.question}</h3>
+                                <div className="grid gap-3 mb-6">
+                                    {['A', 'B', 'C', 'D', 'E'].map(key => {
+                                        const label = q.options[key];
+                                        if (!label) return null;
+                                        
+                                        const isUserChoice = answers[index] === key;
+                                        const isCorrectOption = q.answer === key;
+                                        
+                                        let btnClass = "w-full p-4 rounded-xl border border-slate-200/50 dark:border-slate-600/50 text-left flex items-center gap-4 relative bg-white/40 dark:bg-slate-700/40 text-slate-600 dark:text-slate-400 opacity-75 grayscale";
+                                        let spanClass = "w-8 h-8 rounded-lg flex items-center justify-center font-bold text-base shrink-0 bg-white dark:bg-slate-800 text-slate-500 dark:text-slate-400 shadow-sm";
+                                        
+                                        if (isCorrectOption) {
+                                            btnClass = "w-full p-4 rounded-xl border-2 text-left flex items-center gap-4 relative bg-green-50/80 dark:bg-green-900/30 border-green-500 dark:border-green-600 text-green-800 dark:text-green-200 shadow-md ring-1 ring-green-500";
+                                            spanClass = "w-8 h-8 rounded-lg flex items-center justify-center font-bold text-base shrink-0 bg-green-500 dark:bg-green-600 text-white shadow-sm";
+                                        } else if (isUserChoice) {
+                                            btnClass = "w-full p-4 rounded-xl border-2 text-left flex items-center gap-4 relative bg-red-50/80 dark:bg-red-900/30 border-red-400 dark:border-red-600 text-red-800 dark:text-red-200 shadow-md";
+                                            spanClass = "w-8 h-8 rounded-lg flex items-center justify-center font-bold text-base shrink-0 bg-red-500 dark:bg-red-600 text-white shadow-sm";
+                                        }
+                                        
+                                        return (
+                                            <div key={key} className={btnClass}>
+                                                <span className={spanClass}>{key}</span>
+                                                <span className="text-base font-medium leading-normal flex-1 pr-8 whitespace-pre-wrap">{label}</span>
+                                                {isCorrectOption && <i className="fa-solid fa-circle-check text-2xl text-green-500 dark:text-green-400 absolute right-4 top-1/2 -translate-y-1/2"></i>}
+                                                {isUserChoice && !isCorrectOption && <i className="fa-solid fa-circle-xmark text-2xl text-red-500 dark:text-red-400 absolute right-4 top-1/2 -translate-y-1/2"></i>}
+                                            </div>
+                                        );
+                                    })}
+                                </div>
+                            </div>
+                        );
+                    })}
+                </div>
+            );
+        }
+
+        const currentQ = questions[currentIndex];
+        const hasAnsweredCurrent = !!answers[currentIndex];
+        
+        return (
+            <div className="space-y-4">
+                {questions.length > 0 && (
+                    <div className="glass-panel rounded-[1.5rem] shadow-2xl p-6 md:p-8 relative overflow-hidden">
+                        <div className="flex justify-between items-center mb-6">
+                            <div className="flex items-center gap-2">
+                                <span className="bg-gradient-to-r from-blue-600 to-violet-500 text-white px-4 py-1.5 rounded-lg text-xs font-black uppercase tracking-widest shadow-md">Câu {currentQ ? currentQ.id : ''}</span>
+                                <span className="text-slate-500 dark:text-slate-400 font-bold text-xs tracking-widest uppercase">/ {questions.length}</span>
+                            </div>
+                            <button onClick={toggleFlag} className={`flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-bold border transition-colors shadow-sm ${flagged.has(currentIndex) ? 'bg-orange-100 dark:bg-orange-900/60 border-orange-400 text-orange-600 dark:text-orange-400' : 'bg-white/60 dark:bg-slate-800/60 border-slate-200/50 dark:border-slate-600/50 text-slate-500 hover:text-slate-700 dark:hover:text-slate-200'}`}>
+                                <i className={`fa-solid fa-flag text-sm ${flagged.has(currentIndex) ? 'animate-pulse' : ''}`}></i>
+                                <span className="hidden sm:inline">Đánh dấu</span>
+                            </button>
+                        </div>
+                        <h3 className="text-lg md:text-xl font-bold text-slate-800 dark:text-slate-100 leading-snug mb-6 whitespace-pre-wrap drop-shadow-sm">{currentQ ? currentQ.question : ''}</h3>
+                        <div className="grid gap-3">
+                            {['A', 'B', 'C', 'D', 'E'].map(key => {
+                                const label = currentQ ? currentQ.options[key] : null;
+                                if (!label) return null;
+                                
+                                const isSelected = answers[currentIndex] === key;
+                                const isCorrect = currentQ.answer === key;
+                                const showAnswerState = hasAnsweredCurrent;
+                                
+                                let btnClass = "group w-full p-4 rounded-xl border border-white/60 dark:border-slate-600/50 text-left flex items-center gap-4 option-transition relative bg-white/60 dark:bg-slate-800/60 hover:border-violet-400 hover:border-violet-500 hover:bg-white dark:hover:bg-slate-800 shadow-sm hover:shadow-md";
+                                let spanClass = "w-8 h-8 rounded-lg flex items-center justify-center font-bold text-base shrink-0 transition-all bg-white dark:bg-slate-700 text-slate-500 dark:text-slate-400 shadow-sm group-hover:bg-violet-600 dark:group-hover:bg-violet-600 group-hover:text-white";
+                                
+                                if (showAnswerState) {
+                                    if (isCorrect) {
+                                        btnClass = "group w-full p-4 rounded-xl border-2 text-left flex items-center gap-4 option-transition relative bg-green-50/90 dark:bg-green-900/40 border-green-500 dark:border-green-500 text-green-800 dark:text-green-200 shadow-md";
+                                        spanClass = "w-8 h-8 rounded-lg flex items-center justify-center font-bold text-base shrink-0 transition-all bg-green-500 dark:bg-green-500 text-white shadow-sm";
+                                    } else if (isSelected) {
+                                        btnClass = "group w-full p-4 rounded-xl border-2 text-left flex items-center gap-4 option-transition relative bg-red-50/90 dark:bg-red-900/40 border-red-400 dark:border-red-500 text-red-800 dark:text-red-200 shadow-md";
+                                        spanClass = "w-8 h-8 rounded-lg flex items-center justify-center font-bold text-base shrink-0 transition-all bg-red-500 dark:bg-red-500 text-white shadow-sm";
+                                    } else {
+                                        btnClass = "group w-full p-4 rounded-xl border text-left flex items-center gap-4 option-transition relative border-slate-200/50 dark:border-slate-700/50 bg-white/30 dark:bg-slate-800/30 text-slate-500 dark:text-slate-500 opacity-60 grayscale";
+                                        spanClass = "w-8 h-8 rounded-lg flex items-center justify-center font-bold text-base shrink-0 transition-all bg-slate-200/50 dark:bg-slate-700/50 text-slate-400 dark:text-slate-500 shadow-none";
+                                    }
+                                }
+                                
+                                return (
+                                    <button key={key} onClick={() => handleSelectAnswer(key)} disabled={showAnswerState} className={btnClass}>
+                                        <span className={spanClass}>{key}</span>
+                                        <span className="text-base font-medium leading-normal flex-1 pr-8 whitespace-pre-wrap dark:text-slate-200">{label}</span>
+                                        {showAnswerState && isCorrect && <i className="fa-solid fa-circle-check text-2xl text-blue-500 dark:text-blue-400 absolute right-4 top-1/2 -translate-y-1/2 drop-shadow-sm"></i>}
+                                        {showAnswerState && isSelected && !isCorrect && <i className="fa-solid fa-circle-xmark text-2xl text-red-500 dark:text-red-400 absolute right-4 top-1/2 -translate-y-1/2 drop-shadow-sm"></i>}
+                                    </button>
+                                );
+                            })}
+                        </div>
+                    </div>
+                )}
+
+                {questions.length > 0 && (
+                    <div className="flex items-center justify-between gap-4 pt-4 pb-20 md:pb-4">
+                        <button onClick={() => setCurrentIndex(p => Math.max(0, p - 1))} disabled={currentIndex === 0} className="flex-1 glass-panel px-6 py-3.5 rounded-xl font-bold text-slate-600 dark:text-slate-300 hover:text-blue-600 dark:hover:text-blue-400 hover:border-blue-300 dark:hover:border-blue-600 disabled:opacity-0 transition-all flex items-center justify-center gap-2 uppercase tracking-wide text-xs shadow-sm">
+                            <i className="fa-solid fa-chevron-left text-sm"></i> 
+                            <span className="hidden sm:inline">Câu trước</span>
+                        </button>
+                        <button onClick={() => setCurrentIndex(p => Math.min(questions.length - 1, p + 1))} disabled={currentIndex === questions.length - 1} className="flex-1 glass-panel px-6 py-3.5 rounded-xl font-bold text-slate-800 dark:text-slate-100 hover:bg-blue-50/50 dark:hover:bg-slate-700/50 hover:text-blue-700 dark:hover:text-blue-300 hover:border-blue-300 dark:hover:border-blue-600 transition-all shadow-sm flex items-center justify-center gap-2 uppercase tracking-wide text-xs">
+                            <span className="hidden sm:inline">Câu tiếp</span> 
+                            <i className="fa-solid fa-chevron-right text-sm"></i>
+                        </button>
+                    </div>
+                )}
+            </div>
+        );
+    };
+
+    if (appState === 'intro') {
+        return (
+            <div className="min-h-screen flex flex-col items-center justify-center p-4 relative">
+                <div className="absolute top-4 right-4 z-50 flex gap-2">
+                    <button onClick={() => setIsSoundEnabled(!isSoundEnabled)} className="p-3 glass-panel shadow-lg rounded-full hover:bg-white/90 dark:hover:bg-slate-700/90 transition-colors text-slate-600 dark:text-slate-300 border border-white/50 dark:border-slate-600">
+                        {isSoundEnabled ? <i className="fa-solid fa-volume-high text-xl text-blue-500"></i> : <i className="fa-solid fa-volume-xmark text-xl text-slate-400"></i>}
+                    </button>
+                    <button onClick={() => setIsDarkMode(!isDarkMode)} className="p-3 glass-panel shadow-lg rounded-full hover:bg-white/90 dark:hover:bg-slate-700/90 transition-colors text-slate-600 dark:text-slate-300 border border-white/50 dark:border-slate-600">
+                        {isDarkMode ? <i className="fa-solid fa-sun text-xl text-amber-500"></i> : <i className="fa-solid fa-moon text-xl text-blue-500"></i>}
+                    </button>
+                </div>
+                <div className="max-w-2xl w-full glass-panel rounded-[2rem] shadow-2xl overflow-hidden border border-white/60 dark:border-slate-700/60 relative">
+                    <div className="btn-gradient p-10 flex flex-col items-center text-white text-center relative overflow-hidden">
+                        <div className="absolute top-0 right-0 w-64 h-64 bg-white opacity-20 rounded-full blur-3xl -mr-20 -mt-20"></div>
+                        <div className="absolute bottom-0 left-0 w-40 h-40 bg-white opacity-20 rounded-full blur-2xl -ml-10 -mb-10"></div>
+                        <div className="bg-white/20 backdrop-blur-md p-6 rounded-full mb-5 shadow-xl border border-white/40 z-10">
+                            <i className="fa-solid fa-brain text-5xl text-white"></i>
+                        </div>
+                        <h1 className="text-3xl md:text-4xl font-extrabold uppercase tracking-tight mb-2 z-10 drop-shadow-lg">DƯỢC LÝ LÂM SÀNG</h1>
+                        <p className="text-blue-100 text-lg font-semibold tracking-wide z-10 drop-shadow-md">CHUYÊN ĐỀ: THUỐC HƯỚNG THẦN</p>
+                    </div>
+                    <div className="p-10">
+                        <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mb-8">
+                            <div className="flex items-center gap-4 bg-white/60 dark:bg-slate-800/60 p-5 rounded-2xl border border-white/50 dark:border-slate-700/50 shadow-md transition-transform hover:-translate-y-1">
+                                <div className="bg-blue-100 dark:bg-blue-900/50 p-3 rounded-xl text-blue-600 dark:text-blue-400 shadow-sm"><i className="fa-solid fa-list-check text-2xl"></i></div>
+                                <div><p className="text-xs text-slate-500 dark:text-slate-400 font-bold uppercase tracking-wider">Tổng câu hỏi</p><p className="text-2xl font-black text-slate-800 dark:text-slate-100">{questions.length}</p></div>
+                            </div>
+                            <div className="flex items-center gap-4 bg-white/60 dark:bg-slate-800/60 p-5 rounded-2xl border border-white/50 dark:border-slate-700/50 shadow-md transition-transform hover:-translate-y-1">
+                                <div className="bg-violet-100 dark:bg-violet-900/50 p-3 rounded-xl text-violet-600 dark:text-violet-400 shadow-sm"><i className="fa-regular fa-clock text-2xl"></i></div>
+                                <div><p className="text-xs text-slate-500 dark:text-slate-400 font-bold uppercase tracking-wider">Thời gian</p><p className="text-2xl font-black text-slate-800 dark:text-slate-100">{questions.length} Phút</p></div>
+                            </div>
+                        </div>
+                        <div className="bg-blue-50/70 dark:bg-blue-900/30 rounded-2xl p-6 mb-10 border border-blue-200/50 dark:border-blue-800/50 flex items-start gap-4 text-blue-900 dark:text-blue-200 shadow-inner">
+                            <i className="fa-solid fa-circle-info shrink-0 mt-1 text-xl text-blue-600 dark:text-blue-400"></i>
+                            <div className="text-sm leading-relaxed">
+                                <p className="font-bold mb-1 text-blue-800 dark:text-blue-300">Hướng dẫn làm bài:</p>
+                                <ul className="list-disc pl-5 space-y-1.5 opacity-90">
+                                    <li>Kết quả đúng/sai sẽ hiển thị <strong className="text-blue-900 dark:text-blue-400">ngay lập tức</strong> khi chọn.</li>
+                                    <li>Khi đã chọn, bạn <strong className="text-blue-900 dark:text-blue-400">không thể thay đổi</strong> đáp án của câu đó.</li>
+                                    <li>Sử dụng nút <strong className="text-blue-900 dark:text-blue-400">Đánh dấu cờ</strong> để lưu lại những câu khó.</li>
+                                    <li>Được biên soạn bởi <strong className="text-blue-900 dark:text-blue-400">TEAMDRCAT</strong> dựa trên kiến thức chuẩn Y Hà Nội.</li>
+                                </ul>
+                            </div>
+                        </div>
+                        <button onClick={startQuiz} className="w-full btn-gradient text-white text-xl font-bold py-5 rounded-2xl transition-all shadow-xl hover:shadow-blue-500/50 flex items-center justify-center gap-3 uppercase tracking-wider">
+                            <i className="fa-solid fa-play text-xl"></i> Bắt đầu làm bài
+                        </button>
+                    </div>
+                </div>
+            </div>
+        );
+    }
+
+    return (
+        <div className="min-h-screen flex flex-col md:flex-row relative">
+            {showMatrix && <div className="fixed inset-0 bg-slate-900/40 backdrop-blur-sm z-20 md:hidden" onClick={() => setShowMatrix(false)}></div>}
+            
+            <aside className={`fixed md:sticky top-0 right-0 h-screen w-[360px] md:w-[450px] glass-panel z-30 flex flex-col transition-transform duration-300 ${showMatrix ? 'translate-x-0' : 'translate-x-full md:translate-x-0'} md:order-2 shadow-2xl md:shadow-none`}>
+                <div className="p-6 border-b border-white/30 dark:border-slate-700/50 flex justify-between items-center bg-transparent sticky top-0">
+                    <h2 className="font-black text-slate-800 dark:text-slate-100 flex items-center gap-2 uppercase tracking-tighter text-lg"><i className="fa-solid fa-layer-group text-xl text-blue-500"></i> Danh sách câu hỏi</h2>
+                    <button className="md:hidden text-slate-500 p-2 bg-white/50 dark:bg-slate-700/50 rounded-full hover:bg-white dark:hover:bg-slate-600 transition-colors" onClick={() => setShowMatrix(false)}><i className="fa-solid fa-xmark text-xl"></i></button>
+                </div>
+                <div className="flex-1 overflow-y-auto p-6 custom-scrollbar grid grid-cols-6 gap-3 content-start">
+                    {questions.map((q, i) => {
+                        let navBtnClass = "h-12 w-full rounded-xl text-sm font-extrabold border transition-all relative flex items-center justify-center hover:brightness-95 bg-white/60 dark:bg-slate-700/60 text-slate-500 border-white/50 dark:border-slate-600/50 dark:text-slate-300 shadow-sm";
+                        if (!!answers[i]) {
+                            if (answers[i] === q.answer) {
+                                navBtnClass = "h-12 w-full rounded-xl text-sm font-extrabold border-2 transition-all relative flex items-center justify-center hover:brightness-95 bg-green-100/90 dark:bg-green-900/60 text-green-700 dark:text-green-300 border-green-400 dark:border-green-600 shadow-sm";
+                            } else {
+                                navBtnClass = "h-12 w-full rounded-xl text-sm font-extrabold border-2 transition-all relative flex items-center justify-center hover:brightness-95 bg-red-100/90 dark:bg-red-900/60 text-red-700 dark:text-red-300 border-red-400 dark:border-red-600 shadow-sm";
+                            }
+                        }
+                        if (currentIndex === i && appState !== 'review') {
+                            navBtnClass += " ring-2 ring-blue-500 ring-offset-2 dark:ring-offset-slate-800";
+                        }
+                        if (flagged.has(i)) {
+                            navBtnClass += " !border-orange-400 dark:!border-orange-500 !bg-orange-100/90 dark:!bg-orange-900/50 text-orange-700 dark:text-orange-400";
+                        }
+                        return (
+                            <button 
+                                key={i} 
+                                onClick={() => { 
+                                    if (appState === 'review') { 
+                                        const target = document.getElementById(`review-q-${i}`); 
+                                        if (target) target.scrollIntoView({ behavior: 'smooth', block: 'center' }); 
+                                    } else { 
+                                        setCurrentIndex(i); 
+                                    } 
+                                    if (window.innerWidth < 768) setShowMatrix(false); 
+                                }} 
+                                className={navBtnClass}
+                            >
+                                {i + 1}
+                                {flagged.has(i) && <div className="absolute -top-1.5 -right-1.5 w-3.5 h-3.5 bg-gradient-to-br from-orange-400 to-red-500 rounded-full border-2 border-white dark:border-slate-800 shadow-sm"></div>}
+                            </button>
+                        );
+                    })}
+                </div>
+                <div className="p-6 border-t border-white/30 dark:border-slate-700/50 bg-transparent">
+                    {appState === 'quiz' ? (
+                        <button onClick={() => setAppState('result')} className="w-full btn-gradient text-white font-bold py-4 rounded-xl shadow-lg flex items-center justify-center gap-2 uppercase tracking-wider hover:shadow-blue-500/40 transition-all"><i className="fa-solid fa-paper-plane text-lg"></i> Nộp bài</button>
+                    ) : (
+                        <button onClick={restartQuiz} className="w-full bg-slate-800 dark:bg-slate-700 text-white font-bold py-4 rounded-xl flex items-center justify-center gap-2 hover:bg-slate-900 dark:hover:bg-slate-600 transition-colors shadow-md"><i className="fa-solid fa-rotate-right text-lg"></i> Làm lại từ đầu</button>
+                    )}
+                </div>
+            </aside>
+
+            <main className="flex-1 flex flex-col h-screen md:order-1 overflow-hidden relative">
+                <header className="glass-panel border-b border-white/30 dark:border-slate-700/50 px-6 py-4 flex items-center justify-between sticky top-0 z-10 shadow-sm">
+                    <div className="flex items-center gap-4">
+                        <div className="w-12 h-12 btn-gradient rounded-2xl flex items-center justify-center text-white shadow-lg shadow-blue-200 dark:shadow-none"><i className="fa-solid fa-brain text-2xl"></i></div>
+                        <div className="hidden sm:block"><h1 className="text-sm font-black text-slate-800 dark:text-slate-100 uppercase tracking-tight drop-shadow-sm">DƯỢC LÝ THUỐC HƯỚNG THẦN</h1><p className="text-[11px] text-blue-600 dark:text-blue-400 font-bold uppercase tracking-widest">Tài liệu bởi TeamDrCat</p></div>
+                    </div>
+                    <div className="flex items-center gap-2 sm:gap-4">
+                        <button onClick={() => setIsSoundEnabled(!isSoundEnabled)} className="p-3 bg-white/50 dark:bg-slate-700/50 rounded-2xl hover:bg-white dark:hover:bg-slate-600 transition-colors text-slate-600 dark:text-slate-300 border border-white/40 dark:border-slate-600/50 shadow-sm">
+                            {isSoundEnabled ? <i className="fa-solid fa-volume-high text-xl text-blue-500"></i> : <i className="fa-solid fa-volume-xmark text-xl text-slate-400"></i>}
+                        </button>
+                        <button onClick={() => setIsDarkMode(!isDarkMode)} className="p-3 bg-white/50 dark:bg-slate-700/50 rounded-2xl hover:bg-white dark:hover:bg-slate-600 transition-colors text-slate-600 dark:text-slate-300 border border-white/40 dark:border-slate-600/50 shadow-sm">
+                            {isDarkMode ? <i className="fa-solid fa-sun text-xl text-amber-500"></i> : <i className="fa-solid fa-moon text-xl text-blue-500"></i>}
+                        </button>
+                        {appState === 'quiz' && (
+                            <React.Fragment>
+                                <div className={`px-5 py-2.5 rounded-2xl font-mono text-xl font-black border flex items-center gap-2 shadow-sm transition-colors ${timeRemaining < 300 ? 'bg-red-50/90 dark:bg-red-900/50 border-red-300 dark:border-red-700 text-red-600 dark:text-red-400 animate-pulse' : 'bg-white/60 dark:bg-slate-700/60 border-white/50 dark:border-slate-600/50 text-blue-700 dark:text-blue-300'}`}>
+                                    <i className="fa-regular fa-clock text-xl"></i> {formatTime(timeRemaining)}
+                                </div>
+                                <button onClick={togglePause} className="p-3 bg-white/50 dark:bg-slate-700/50 rounded-2xl hover:bg-white dark:hover:bg-slate-600 transition-colors text-blue-600 dark:text-blue-400 border border-white/40 dark:border-slate-600/50 shadow-sm">
+                                    {isPaused ? <i className="fa-solid fa-play text-xl"></i> : <i className="fa-solid fa-pause text-xl"></i>}
+                                </button>
+                            </React.Fragment>
+                        )}
+                        {appState === 'review' && <div className="px-5 py-2.5 rounded-2xl font-bold bg-amber-100/90 dark:bg-amber-900/50 text-amber-700 dark:text-amber-400 flex items-center gap-2 border border-amber-300 dark:border-amber-700 shadow-sm"><i className="fa-solid fa-eye text-lg"></i> <span className="hidden sm:inline">Chế độ xem lại</span></div>}
+                        <button className="md:hidden bg-white/50 dark:bg-slate-700/50 text-blue-600 dark:text-blue-400 px-4 py-3 font-bold rounded-2xl flex items-center gap-2 border border-white/40 dark:border-slate-600/50 shadow-sm" onClick={() => setShowMatrix(true)}><i className="fa-solid fa-bars text-lg"></i></button>
+                    </div>
+                </header>
+
+                <div ref={scrollContainerRef} className="flex-1 overflow-y-auto p-4 md:p-8 custom-scrollbar relative z-0">
+                    <div className="max-w-4xl mx-auto w-full pb-8">
+                        {renderQuizContent()}
+                    </div>
+                </div>
+            </main>
+        </div>
+    );
+}
+
+const root = ReactDOM.createRoot(document.getElementById('root'));
+root.render(<App />);
+</script>
+</body>
+</html>
